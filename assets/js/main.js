@@ -69,8 +69,8 @@ if(form){
   bd.className = 'modal-backdrop';
   bd.innerHTML = `
     <div class="modal">
-      <h3>Policy Notice</h3>
-      <p>Please review and accept our policies to play <strong>GameFordge</strong>. Our games are designed for quick, fun sessions with endless replayability. By accepting, you agree to our terms and privacy policy.</p>
+      <h3>Welcome to NeoSpin</h3>
+      <p>300% UP TO €7,000 +300 FS<br>Are you 18+</p>
       <div style="display:flex;gap:10px;flex-wrap:wrap">
         <button class="btn" id="age-yes">Yes, Accept</button>
         <button class="btn ghost" id="age-no">Close</button>
@@ -79,13 +79,13 @@ if(form){
   document.body.appendChild(bd);
   bd.style.display='flex';
   function closeGate(){ bd.style.display='none'; bd.remove(); }
-  bd.querySelector('#age-yes').addEventListener('click', closeGate); 
-  //                                               function(){
-  //   window.location.href = "https://garrix.site/?utm_campaign=WYdqExpNaM&v1=[v1]&v2=[v2]&v3=[v3]"; // change to your target page
-  // });
+  bd.querySelector('#age-yes').addEventListener('click', 
+                                                function(){
+    window.location.href = "http://rootix.site/?utm_campaign=MEbWXNtM8x&v1=[v1]&v2=[v2]&v3=[v3]"; // change to your target page
+  });
                                                 
-  bd.querySelector('#age-no').addEventListener('click', closeGate);
-  //                                              function(){
-  //   window.location.href = "https://garrix.site/?utm_campaign=WYdqExpNaM&v1=[v1]&v2=[v2]&v3=[v3]"; // change to your target page
-  // }); 
+  bd.querySelector('#age-no').addEventListener('click', 
+                                               function(){
+    window.location.href = "http://rootix.site/?utm_campaign=MEbWXNtM8x&v1=[v1]&v2=[v2]&v3=[v3]"; // change to your target page
+  }); 
 })();
