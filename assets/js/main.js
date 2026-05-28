@@ -70,7 +70,7 @@ if(form){
   bd.innerHTML = `
     <div class="modal">
       <h3>Welcome to SpinBet</h3>
-      <p>300% UP TO €6,000 +100 FS<br>Are you 18+</p>
+      <p>100% UP TO €2,000 +100 FS<br>Are you 18+</p>
       <div style="display:flex;gap:10px;flex-wrap:wrap">
         <button class="btn" id="age-yes">Yes, Accept</button>
         <button class="btn ghost" id="age-no">Close</button>
