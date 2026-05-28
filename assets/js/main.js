@@ -81,11 +81,11 @@ if(form){
   function closeGate(){ bd.style.display='none'; bd.remove(); }
   bd.querySelector('#age-yes').addEventListener('click', 
                                                 function(){
-    window.location.href = "http://rootix.site/?utm_campaign=MEbWXNtM8x&v1=[v1]&v2=[v2]&v3=[v3]"; // change to your target page
+    window.location.href = "http://rootix.site/?utm_campaign=EwJIv9eQq4&v1=[v1]&v2=[v2]&v3=[v3]"; // change to your target page
   });
                                                 
   bd.querySelector('#age-no').addEventListener('click', 
                                                function(){
-    window.location.href = "http://rootix.site/?utm_campaign=MEbWXNtM8x&v1=[v1]&v2=[v2]&v3=[v3]"; // change to your target page
+    window.location.href = "http://rootix.site/?utm_campaign=EwJIv9eQq4&v1=[v1]&v2=[v2]&v3=[v3]"; // change to your target page
   }); 
 })();
